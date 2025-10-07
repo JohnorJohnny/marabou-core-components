@@ -2,7 +2,7 @@
 import React, { useEffect } from 'react';
 import PropTypes from 'prop-types';
 // 组件核心
-import { LazyLoad as ReactLazyLoad } from 'react-lazyload';
+import ReactLazyLoad from 'react-lazyload';
 // 辅助库
 import { useLoading } from '../utils/utils';
 

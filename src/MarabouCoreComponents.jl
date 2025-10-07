@@ -15,20 +15,6 @@ function __init__()
             version = version,
             [
                 DashBase.Resource(
-    relative_package_path = "async-MarabouCoreComponents.js",
-    external_url = "https://unpkg.com/marabou_core_components@0.0.1/marabou_core_components/async-MarabouCoreComponents.js",
-    dynamic = nothing,
-    async = :true,
-    type = :js
-),
-DashBase.Resource(
-    relative_package_path = "async-MarabouCoreComponents.js.map",
-    external_url = "https://unpkg.com/marabou_core_components@0.0.1/marabou_core_components/async-MarabouCoreComponents.js.map",
-    dynamic = true,
-    async = nothing,
-    type = :js
-),
-DashBase.Resource(
     relative_package_path = "marabou_core_components.min.js",
     external_url = nothing,
     dynamic = nothing,
