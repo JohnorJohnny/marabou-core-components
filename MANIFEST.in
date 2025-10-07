@@ -1,0 +1,11 @@
+include marabou_core_components/marabou_core_components.min.js
+include marabou_core_components/marabou_core_components.min.js.map
+include marabou_core_components/async-*.js
+include marabou_core_components/async-*.js.map
+include marabou_core_components/*-shared.js
+include marabou_core_components/*-shared.js.map
+include marabou_core_components/metadata.json
+include marabou_core_components/package-info.json
+include README.md
+include LICENSE
+include package.json
